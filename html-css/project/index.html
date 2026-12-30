@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>profile card</title>
+    <link rel="stylesheet" href="syles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="#top">Gopal<span>.</span></a>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <p class="eyebrow">BACKEND DEVELOPER • STUDENT</p>
+          <h1 id="hero-title">
+            Hi, I'm Gopal. I build the parts of apps you don't see.
+          </h1>
+          <p class="lead">
+            I work with Python, the Frappe Framework and ERPNext, and I'm
+            learning to build full websites from scratch: HTML, CSS and beyond.
+          </p>
+          <ul class="tags" aria-label="Main tools">
+            <li>Python</li>
+            <li>Frappe</li>
+            <li>ERPNext</li>
+            <li>SQL</li>
+            <li>HTML &amp; CSS</li>
+          </ul>
+          <div class="actions">
+            <a class="button" href="#contact">Get in touch</a>
+            <a class="text-link" href="https://github.com/gopaldamani07"
+              >View GitHub</a
+            >
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Quick facts">
+          <div class="avatar" aria-hidden="true">G</div>
+          <h2>Gopal</h2>
+          <p class="role">Backend Developer</p>
+          <div class="stats">
+            <div><span>Internship</span><strong>AJNA</strong></div>
+            <div><span>Projects</span><strong>3+</strong></div>
+            <div><span>Focus</span><strong>ERP</strong></div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="block" aria-labelledby="about">
+        <h2 id="about">About me</h2>
+        <p>
+          I'm a student who completed a backend developer internship at AJNA,
+          where I worked on Frappe Framework and ERPNext customization for real
+          clients. I like finding out <em>why</em> something breaks, not just
+          making the error go away.
+        </p>
+        <div class="note">
+          <p class="note-title">Currently learning</p>
+          <p class="note-text">
+            Data structures and algorithms, frontend fundamentals, and how to
+            debug systematically.
+          </p>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="skills">
+        <h2 id="skills">Skills</h2>
+        <div class="skills-grid">
+          <div>
+            <h3>What I do</h3>
+            <ul class="checklist">
+              <li>Customize ERPNext doctypes, forms and print formats</li>
+              <li>Write server-side logic and APIs in Python</li>
+              <li>Design database tables and write SQL queries</li>
+              <li>Build responsive pages with HTML and CSS</li>
+            </ul>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Tool</th>
+                <th scope="col">Level</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Python</th>
+                <td>Working</td>
+              </tr>
+              <tr>
+                <th scope="row">Frappe / ERPNext</th>
+                <td>Working</td>
+              </tr>
+              <tr>
+                <th scope="row">SQL</th>
+                <td>Learning</td>
+              </tr>
+              <tr>
+                <th scope="row">HTML &amp; CSS</th>
+                <td>Learning</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="projects">
+        <h2 id="projects">Projects</h2>
+        <div class="project-grid">
+          <article class="project">
+            <p class="project-type">Client app</p>
+            <h3>Gaming Zone Billing</h3>
+            <p>
+              Billing for a gaming zone: game sessions, food corner orders,
+              customer records and PDF invoices.
+            </p>
+            <a class="text-link" href="#">See details →</a>
+          </article>
+          <article class="project">
+            <p class="project-type">Team project</p>
+            <h3>ERP System</h3>
+            <p>
+              An ERP built with a friend to learn backend and frontend, split by
+              module, each on its own git branch.
+            </p>
+            <a class="text-link" href="#">See details →</a>
+          </article>
+          <article class="project">
+            <p class="project-type">In progress</p>
+            <h3>Invoicing SaaS</h3>
+            <p>
+              A multi-tenant invoicing app for small businesses, with add-on
+              modules and an admin panel.
+            </p>
+            <a class="text-link" href="#">See details →</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="experience">
+        <h2 id="experience">Experience</h2>
+        <ol class="steps">
+          <li>
+            <strong>Backend Developer Intern, AJNA.</strong> Customized ERPNext
+            for client businesses using the Frappe Framework.
+          </li>
+          <li>
+            <strong>Student.</strong> Studying computer science and practising
+            DSA, backend and frontend development.
+          </li>
+        </ol>
+      </section>
+
+      <section class="block contact" aria-labelledby="contact">
+        <div class="contact-intro">
+          <h2 id="contact">Let's work together</h2>
+          <p>
+            Have a project, an internship or a question? Send a message and I'll
+            reply within two days.
+          </p>
+        </div>
+
+        <form class="form" action="#" method="get">
+          <div class="two-col">
+            <div class="field">
+              <label for="first-name">First name <span>*</span></label>
+              <input
+                id="first-name"
+                name="first-name"
+                type="text"
+                placeholder="gopal"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="last-name">Last name <span>*</span></label>
+              <input
+                id="last-name"
+                name="last-name"
+                type="text"
+                placeholder="damani"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email <span>*</span></label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="gopaldamani@.com"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="topic">What is it about?</label>
+            <select id="topic" name="topic">
+              <option>A project</option>
+              <option>An internship or job</option>
+              <option>Just saying hi</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>Timeline</legend>
+            <div class="radio-row">
+              <label
+                ><input type="radio" name="timeline" value="now" checked />
+                Right now</label
+              >
+              <label
+                ><input type="radio" name="timeline" value="month" /> This
+                month</label
+              >
+              <label
+                ><input type="radio" name="timeline" value="later" />
+                Later</label
+              >
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="message">Message <span>*</span></label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Tell me a little about it…"
+              required
+            ></textarea>
+          </div>
+
+          <label class="checkbox">
+            <input type="checkbox" name="copy" />
+            Send me a copy of this message
+          </label>
+
+          <button type="submit">Send message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer"></footer>
+  </body>
+</html>

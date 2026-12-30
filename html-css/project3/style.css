@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: system-ui, sans-serif;
+}
+
+.learn {
+  max-width: 760px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px #0000000d;
+}
+
+.fresh {
+  padding: 12px 32px;
+  font-size: 13px;
+  color: #556152de;
+  background: #e9efe6;
+}
+.fresh p {
+  margin: 0;
+}
+.veggie p:first-child {
+  margin: 0 0 12px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: #5a7a3a;
+}
+
+.veggie h1 {
+  font-size: clamp(34px, 6vw, 50px);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  margin: 12px 0 20px;
+}
+.veggie h1 + p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #566057;
+}
+.time {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  padding: 20px;
+  margin: 28px 0 32px;
+  background: #f1f5e9;
+  border-radius: 12px;
+}
+
+.time span,
+.time strong {
+  display: block;
+  font-size: 13px;
+}
+
+.time span {
+  color: #71806a;
+  margin-bottom: 8px;
+}
+
+.time strong {
+  font-size: 15px;
+}
+.items-name h1,
+.how-maid h1,
+.estimate h1 {
+  font-size: 28px;
+  color: #48613a;
+  margin: 0 0 16px;
+}
+.how-maid ol {
+  padding-left: 25px;
+}
+
+.how-maid li {
+  padding: 7px 0 7px 10px;
+  line-height: 1.6;
+}
+
+.how-maid li::marker {
+  font-weight: bold;
+  color: #6d874d;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th,
+td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #e0e6da;
+  text-align: left;
+}
+
+td {
+  text-align: right;
+}
+
+thead {
+  background: #f1f5e9;
+}

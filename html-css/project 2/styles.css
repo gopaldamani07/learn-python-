@@ -1,0 +1,146 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #202d41;
+  background: #f3f6fab1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 48px 24px;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 64px;
+  align-items: start;
+}
+.first-section {
+  padding-top: 52px;
+}
+
+.first-p {
+  color: #2b6c72;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+}
+
+.first-h {
+  font-size: clamp(34px, 5vw, 58px);
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+  margin: 16px 0;
+}
+
+.idea {
+  color: #657386;
+  line-height: 1.75;
+  max-width: 350px;
+}
+.box {
+  margin-top: 60px;
+  padding: 24px;
+  border-left: 4px solid #2b8785;
+  background: rgba(0, 128, 0, 0.076);
+  border-radius: 0 12px 12px 0;
+}
+
+.box-div {
+  font-weight: 700;
+  margin: 0;
+}
+
+.box-div-1 {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #657386;
+  margin-bottom: 0;
+}
+.form {
+  padding: 36px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px #18344b0e;
+}
+
+h2 {
+  margin: 0 0 28px;
+  font-size: 25px;
+}
+.two-col {
+  display: flex;
+  gap: 16px;
+}
+
+.two-col .field {
+  flex: 1;
+
+}
+
+
+.field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.field {
+  margin-bottom: 20px;
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #cdd6df;
+  border-radius: 9px;
+  font: inherit;
+  color: #202d41;
+}
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 22px;
+}
+.field label,
+legend {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.radio-row label,
+.clickbox {
+  font-size: 14px;
+  color: #4c596a;
+}
+.clickbox {
+  display: flex;
+  gap: 9px;
+  align-items: start;
+  margin: 8px 0 24px;
+}
+
+button {
+  border: 0;
+  background: #126f6d;
+  color: white;
+  border-radius: 9px;
+  padding: 14px 22px;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+.lastline {
+  font-size: 10px;
+  color: #7c899ae0;
+}

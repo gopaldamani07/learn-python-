@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="first-section">
+        <p class="first-p">LET’S CONNECT</p>
+        <h1 class="first-h">Tell us about your idea.</h1>
+        <p class="idea">
+          Have a project in mind? Fill in the details and we'll take it from
+          there.
+        </p>
+        <div class="box">
+          <p class="box-div">What happens next?</p>
+          <p class="box-div-1">
+            This demo does not send data. Practice the built-in HTML form
+            behavior.
+          </p>
+        </div>
+      </section>
+
+      <section class="form" aria-labelledby="inquiry">
+        <h2 id="inquiry">Project inquiry</h2>
+
+        <form action="#" method="get">
+          <div class="two-col">
+            <div class="field">
+              <label for="first-name">First name <span>*</span></label>
+              <input
+                id="first-name"
+                name="first-name"
+                type="text"
+                placeholder="Alex"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="last-name">Last name <span>*</span></label>
+              <input
+                id="last-name"
+                name="last-name"
+                type="text"
+                placeholder="Morgan"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email-id">Email address <span>*</span></label>
+            <input
+              id="email-id"
+              name="email-id"
+              type="email"
+              placeholder="alex@example.com"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="project-type">Project type</label>
+            <select id="project-type" name="project-type">
+              <option value="">Choose a project type</option>
+              <option>Website</option>
+              <option>Branding</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>Estimated budget</legend>
+            <div class="radio-row">
+              <label
+                ><input type="radio" name="budget" value="small" checked />
+                Under $2k</label
+              >
+              <label
+                ><input type="radio" name="budget" value="medium" />
+                $2k–$5k</label
+              >
+              <label
+                ><input type="radio" name="budget" value="large" /> $5k+</label
+              >
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="your-message">Your message <span>*</span></label>
+            <textarea
+              id="your-message"
+              name="your-message"
+              rows="5"
+              placeholder="Share a little about what you're building..."
+              required
+            ></textarea>
+          </div>
+
+          <label class="clickbox">
+            <input type="checkbox" name="updates" /> Send me occasional project
+            updates
+          </label>
+
+          <button type="submit">Send inquiry →</button>
+          <p class="lastline">* Required fields · Demonstration form only</p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

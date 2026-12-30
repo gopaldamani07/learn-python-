@@ -1,0 +1,318 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #2a2c26;
+  background: #fbfbf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.top-bar {
+  border-bottom: 1px solid #e3e4dc;
+}
+
+.top-row {
+  height: 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.logo span {
+  font-size: 10px;
+  vertical-align: top;
+}
+
+.menu {
+  display: flex;
+  gap: 32px;
+  font-size: 13px;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+.cart-link {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.path {
+  font-size: 12px;
+  color: #969a91;
+  margin: 28px 0;
+}
+
+.path a {
+  color: #555a50;
+}
+
+.path a:hover {
+  text-decoration: underline;
+}
+
+.product-page {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 60px;
+  align-items: start;
+  padding-bottom: 80px;
+}
+
+.buy-box {
+  position: sticky;
+  top: 24px;
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.photos img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.main-photo {
+  grid-column: 1 / -1;
+  aspect-ratio: 1.1;
+  background: #ece7dd;
+  position: relative;
+}
+
+.small-photo {
+  aspect-ratio: 1;
+  background: #efede8;
+}
+
+.photo-tag {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: white;
+  padding: 8px 12px;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.tagline {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #8b876e;
+  margin: 0 0 12px;
+}
+
+h1 {
+  font-size: 46px;
+  line-height: 1.1;
+  margin: 0 0 16px;
+}
+
+.stars {
+  color: #b58c52;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.stars span {
+  color: #84897e;
+  font-size: 12px;
+  letter-spacing: 0;
+  margin-left: 6px;
+}
+
+.cost {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 26px 0 14px;
+}
+
+.intro {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #6f746c;
+  max-width: 440px;
+}
+
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 30px 0 0;
+}
+
+legend {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 14px;
+}
+
+.color-list,
+.size-list {
+  display: flex;
+  gap: 12px;
+}
+
+.color-list label,
+.size-list label {
+  position: relative;
+  cursor: pointer;
+}
+
+.color-list input,
+.size-list input {
+  position: absolute;
+  opacity: 0;
+}
+
+.dot {
+  display: block;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 0 0 1px #d2d5cd;
+}
+
+.dot-sand {
+  background: #bba78e;
+}
+
+.dot-olive {
+  background: #68735d;
+}
+
+.dot-charcoal {
+  background: #404541;
+}
+
+.color-list input:checked + .dot {
+  box-shadow: 0 0 0 2px #333c31;
+}
+
+.size-list span {
+  display: block;
+  padding: 12px 22px;
+  border: 1px solid #d7dad3;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.size-list input:checked + span {
+  border-color: #29342b;
+  background: #edf1eb;
+}
+
+.hide-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.bag-btn {
+  width: 100%;
+  margin-top: 30px;
+  padding: 18px;
+  border: 0;
+  background: #313b31;
+  color: white;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.bag-btn:hover {
+  background: #1c2a1e;
+}
+
+.free-ship {
+  font-size: 12px;
+  color: #67816b;
+  margin-top: 14px;
+}
+
+.more-info {
+  margin-top: 36px;
+  border-top: 1px solid #e2e4dd;
+}
+
+.more-info details {
+  border-bottom: 1px solid #e2e4dd;
+  padding: 18px 0;
+}
+
+.more-info summary {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: bold;
+  list-style: none;
+}
+
+.more-info summary::after {
+  content: "+";
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.more-info details[open] summary::after {
+  content: "−";
+}
+
+.more-info details p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #6f746c;
+}
+
+.site-footer {
+  background: #eaece5;
+  padding: 34px 0;
+}
+
+.site-footer .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-footer strong {
+  font-size: 20px;
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 12px;
+  color: #787f74;
+}
